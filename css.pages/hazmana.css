@@ -1,0 +1,52 @@
+.hazmana {
+    text-align: center;
+    font-size: 80px;
+    animation:kofech 20s infinite;
+}
+@keyframes kofech {
+    0% {
+        color: #fdce04;
+        transform: scale(1);
+    }
+
+    20% {
+        color: #fd5104;
+        transform: scale(2);
+    }
+
+    40% {
+        color: #ff080b;
+        transform: scale(2);
+    }
+
+    60% {
+        color: #f53aaa;
+        transform: scale(3);
+    }
+
+    80% {
+        color: #3b0ebc;
+        transform: scale(3);
+    }
+
+    100% {
+        color: #00a3fe;
+        transform: scale(4);
+    }
+}
+@media only screen and (min-width: 768px) and (max-width: 1024px) {
+    .hazmana {
+        text-align: center;
+        font-size: 80px;
+        animation:kofech 20s infinite;
+    
+}
+}
+
+@media only screen and (max-width: 480px) {
+    .hazmana {
+        text-align: center;
+        font-size: 80px;
+        animation:kofech 20s infinite;
+    }
+}

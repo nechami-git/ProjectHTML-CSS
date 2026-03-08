@@ -1,0 +1,66 @@
+
+.headalbum{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 3vw;
+    margin-top: 2rem;
+    justify-content: center;
+}
+#imagea{
+    width:19vw;
+    height: auto;
+    margin-bottom: 0%;
+    border-radius: 8px;
+}
+.album{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    float: right;
+
+}
+#namea{
+    text-align: center;
+    font-size: 1.3rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgba(240, 103, 82, 0.491);
+}
+#imagea:hover{
+    box-shadow: 0 0 5px 5px #100e0e;
+}
+.sal{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+    border-radius: 5px;
+}
+@media only screen and (min-width: 768px) and (max-width: 1024px){
+    .headalbum{
+        gap: 5vw;
+        margin-top: 2rem;
+    }
+    #imagea{
+        width: 44vw ;
+        height: auto;
+    }
+    #namea{
+        font-size: 1.5rem;
+    }
+
+}
+@media only screen and (max-width: 480px){
+    .headalbum{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6vw;
+        margin-top: 2rem;
+    }
+    #imagea{
+        width: 82vw ;
+        height: auto;
+    }
+    #namea{
+        font-size: 1.5rem;
+    }
+}

@@ -1,0 +1,75 @@
+.album {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 1rem;
+    margin-left: 5rem;
+    align-items: center;
+}
+
+.img {
+    width: 22vw;
+    height: auto;
+}
+
+.namealbum {
+    color: rgba(251, 2, 89, 0.683);
+    font-size: 120%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-left: 7rem;
+}
+
+main {
+    background-color: gray;
+}
+
+.sal {
+    display: flex;
+    justify-content: center;
+    margin: 1em;
+}
+
+.img:hover {
+    box-shadow: 0 0 5px 5px #100e0e;
+}
+
+section {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+@media only screen and (min-width: 768px) and (max-width: 1300px) {
+    .album {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        margin-left: 4rem;
+    }
+
+    .img {
+        margin: 0.5em;
+    }
+    .namealbum{
+        margin-left: 0rem;
+        text-align: center;
+        
+    }
+}
+
+@media only screen and (max-width: 480px) {
+    .album {
+        display: grid;
+        grid-template-columns: 1fr;
+        margin-left: 0rem;
+    }
+
+    .img {
+        width: 80vw;
+        margin: 1em;
+    }
+    .namealbum{
+        margin-left: 0rem;
+        text-align: center;
+        
+    }
+        
+    }

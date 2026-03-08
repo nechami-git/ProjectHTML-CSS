@@ -1,0 +1,33 @@
+h1{
+    text-align: center;
+}
+.bchar{
+display: flex;
+justify-content: center;
+gap: 1em;
+}
+.bchar1{
+    font-size:1.5em;
+}
+.prat{
+    display: flex;
+    justify-content: center;
+    gap: 1em;
+    margin: 1em; 
+}
+body{
+    background-color: gray;
+}
+
+.bchar2{
+    font-size: 2em;
+}
+
+.button {
+    width: 155px;
+    height: 37px
+}
+
+.button:hover{
+    background-color:#dcbd76;
+}
